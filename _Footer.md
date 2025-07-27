@@ -171,9 +171,9 @@ bioreactor-cacao/
 pip install mpi4py dolfinx ufl petsc4py numpy matplotlib pyvista
 
 # 2. Ejecutar simulación de caja de madera
-python run_evaporation_analysis_<material>.py
+python run_evaporation_analysis_box.py
 
-# 3. Ejecutar simulación de tambor hexagonal
+# 3. Ejecutar simulación de tambor hexagonal de madera
 python run_evaporation_analysis_hexagon_.py
 ```
 
