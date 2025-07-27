@@ -230,14 +230,13 @@ python run_evaporation_analysis_hexagon_.py
 
 ## 📝 Notas Adicionales
 
-```markdown
 - El modelo resuelve **conducción térmica** dentro del material (mecanismo principal).
 - **Convección externa** como condición de frontera (h = 10 W/m²·K).
 - **Ventilación pasiva:** aire fluye por aberturas inferiores y laterales (caja) o ranuras del tambor.
 - **Evaporación del contenido:** enfriamiento activo según humedad y área de superficie.
 - **Generación de calor de fermentación** variable según cinética enzimática.
 - Resultados validados con datos experimentales de fermentación de cacao.
-```
+
 
 ## 🔮 Extensiones Futuras
 
