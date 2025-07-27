@@ -240,14 +240,12 @@ python run_evaporation_analysis_hexagon_.py
 
 ## 🔮 Extensiones Futuras
 
-```markdown
 - [ ] Modelar espacio de aire superior en la caja (actualmente implícito).
 - [ ] Incorporar control de temperatura activo (resistencias o refrigeración).
 - [ ] Optimización multiobjetivo: uniformidad térmica vs. retención de humedad.
 - [ ] Análisis de sensibilidad paramétrica: propiedades térmicas y coeficientes de convección/evaporación.
 - [ ] Evaluar efectos de velocidad de rotación y ángulo de tambor en la transferencia de calor.
 - [ ] Comparar desempeño ante variaciones de carga y propiedades del grano.
-```
 
 ---
 
