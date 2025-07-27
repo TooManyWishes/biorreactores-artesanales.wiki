@@ -1,8 +1,10 @@
-# Primer Enfoque
+# 🍫 Modelado Térmico de Biorreactores para Fermentación de Cacao
 
 ---
 
-# 🍫 Modelado Térmico de Biorreactores para Fermentación de Cacao
+# Primer Enfoque
+
+---
 
 ## 📋 Descripción del Proyecto
 
@@ -127,8 +129,6 @@ python run_complete_analysis_[].py
 # Segundo Enfoque
 
 ---
-
-# 🍫 Modelado Térmico de Biorreactores de Cacao
 
 ## 📋 Descripción del Proyecto
 
